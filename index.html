@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio - Muttaqi Zakwan Afif</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="preloader" id="preloader"><div class="loader"></div></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="blob blob-1"></div><div class="blob blob-2"></div><div class="blob blob-3"></div>
+<div class="particles" id="particles"></div>
+
+<nav id="navbar">
+  <div class="logo" data-i18n="logo">MZ Afif</div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" data-i18n="nav.home">Home</a></li>
+    <li><a href="#about" data-i18n="nav.about">About</a></li>
+    <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+    <li><a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a></li>
+    <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="icon-btn lang-btn" onclick="toggleLang()" id="langBtn" title="Switch Language">🇩 ID</button>
+    <button class="icon-btn" onclick="toggleTheme()" id="themeBtn" title="Toggle Theme">🌙</button>
+    <div class="icon-btn hamburger" onclick="toggleMenu()"></div>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-decor hero-decor-1"></div>
+  <div class="hero-decor hero-decor-2"></div>
+  <div class="hero-decor hero-decor-3"></div>
+  <div class="tech-float tech-float-1">⚛️</div>
+  <div class="tech-float tech-float-2">🎨</div>
+  <div class="tech-float tech-float-3">💻</div>
+  <div class="tech-float tech-float-4"></div>
+  
+  <div class="hero-container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span>
+        <span data-i18n="hero.badge">Available for work</span>
+      </div>
+      <h1><span data-i18n="hero.greeting">Halo, Saya</span> <span class="gradient-text" data-i18n="hero.name">Muttaqi Zakwan Afif</span></h1>
+      <div class="typing-wrapper"><span id="typing"></span><span class="typing-cursor">&nbsp;</span></div>
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary" data-i18n="hero.btn1">Lihat Karya Saya →</a>
+        <a href="#contact" class="btn btn-outline" data-i18n="hero.btn2">Hubungi Saya</a>
+      </div>
+    </div>
+    
+    <div class="hero-image-wrapper">
+      <div class="hero-image-container">
+        <div class="hero-image-bg"></div>
+        <div class="hero-image" id="heroProfileImg">
+          <img id="heroProfileImage" src="profil1.png" alt="Profile" style="display:block;">
+          <span class="fallback-initials" id="heroFallbackInitials" style="display:none;">MZA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="reveal">
+  <h2 class="section-title"><span data-i18n="about.title1">Tentang</span> <span class="gradient-text" data-i18n="about.title2">Saya</span></h2>
+  <p class="section-subtitle" data-i18n="about.subtitle">Kenali lebih dekat siapa saya dan apa yang saya lakukan</p>
+  <div class="about-container">
+    <div class="about-img-wrapper">
+      <div class="about-img" id="profileImg">
+        <img id="profileImage" src="profil2.png" alt="Profile" style="display:block;">
+        <span class="fallback-initials" id="fallbackInitials" style="display:none;">MZA</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <h3 data-i18n="about.role">Web Developer & UI/UX Designer</h3>
+      <p data-i18n="about.p1">Saya adalah mahasiswa Program Studi Informatika Semester 2 yang memiliki minat besar dalam pengembangan web dan teknologi digital. Saat ini saya sedang mempelajari HTML, CSS, JavaScript, dasar-dasar Python, serta konsep UI/UX untuk membangun website yang responsif dan mudah digunakan.</p>
+      <p data-i18n="about.p2">Saya senang mempelajari teknologi baru dan terus mengembangkan kemampuan melalui proyek perkuliahan maupun latihan mandiri. Bagi saya, setiap proyek adalah kesempatan untuk meningkatkan keterampilan, berpikir kreatif, dan menghasilkan solusi digital yang bermanfaat. Saya berkomitmen untuk terus belajar dan berkembang sebagai calon web developer yang profesional.</p>
+      <div class="about-tags">
+        <span class="tag" data-i18n="about.tag1">🎨 Creative</span>
+        <span class="tag" data-i18n="about.tag2">💻 Problem Solver</span>
+        <span class="tag" data-i18n="about.tag3">🚀 Fast Learner</span>
+        <span class="tag" data-i18n="about.tag4">🤝 Team Player</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="reveal">
+  <h2 class="section-title"><span data-i18n="skills.title1">Keahlian</span> <span class="gradient-text" data-i18n="skills.title2">Saya</span></h2>
+  <p class="section-subtitle" data-i18n="skills.subtitle">Teknologi dan tools yang saya kuasai</p>
+  <div class="skills-grid">
+    <div class="skill-card"><div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5"></div><h4 data-i18n="skills.s1.title">HTML</h4></div>
+    <div class="skill-card"><div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript"></div><h4 data-i18n="skills.s2.title">JavaScript</h4></div>
+    <div class="skill-card"><div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python"></div><h4 data-i18n="skills.s3.title">Python</h4></div>
+    <div class="skill-card"><div class="skill-icon"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma"></div><h4 data-i18n="skills.s4.title">UI/UX</h4></div>
+  </div>
+</section>
+
+<section id="portfolio" class="reveal">
+  <h2 class="section-title"><span data-i18n="portfolio.title1">Portofolio</span> <span class="gradient-text" data-i18n="portfolio.title2">Saya</span></h2>
+  <p class="section-subtitle" data-i18n="portfolio.subtitle">Beberapa karya terbaik yang telah saya kerjakan</p>
+  <div class="portfolio-filter">
+    <button class="filter-btn active" data-filter="all" data-i18n="portfolio.filter.all">Semua</button>
+    <button class="filter-btn" data-filter="branding">Branding</button>
+    <button class="filter-btn" data-filter="game">Game</button>
+  </div>
+  <div class="portfolio-grid">
+    
+    <div class="project-card" data-category="branding" data-project-id="p1">
+      <div class="project-img">
+        <img class="project-preview" src="proyek1.png" alt="Warkotjan" style="display:block;">
+        <span class="project-emoji" style="display:none;">🎨</span>
+        <div class="project-overlay">
+          <a href="https://rivandanu.github.io/kasirwarkotjan/" target="_blank" class="overlay-btn">👁️</a>
+          <a href="https://rivandanu.github.io/kasirwarkotjan/" target="_blank" class="overlay-btn">🔗</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h4>Warkotjan</h4>
+        <p>Desain logo dan branding identity dengan gaya modern dan tipografi khas Jepang.</p>
+        <div class="project-tags">
+          <span class="project-tag">Branding</span>
+          <span class="project-tag">Logo Design</span>
+          <span class="project-tag">Typography</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="project-card" data-category="game" data-project-id="p2">
+      <div class="project-img">
+        <img class="project-preview" src="proyek2.png" alt="Platformer Game" style="display:block;">
+        <span class="project-emoji" style="display:none;">🎮</span>
+        <div class="project-overlay">
+          <a href="#" class="overlay-btn">️</a>
+          <a href="#" class="overlay-btn">🔗</a>
+        </div>
+      </div>
+      <div class="project-info">
+        <h4>Platformer Game</h4>
+        <p>Game platformer pixel art dengan mekanik lompat, koin, dan level yang menantang.</p>
+        <div class="project-tags">
+          <span class="project-tag">Game Dev</span>
+          <span class="project-tag">Pixel Art</span>
+          <span class="project-tag">JavaScript</span>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+</section>
+
+<section id="contact" class="reveal">
+  <h2 class="section-title"><span data-i18n="contact.title1">Hubungi</span> <span class="gradient-text" data-i18n="contact.title2">Saya</span></h2>
+  <p class="section-subtitle" data-i18n="contact.subtitle">Punya proyek menarik? Mari kita berdiskusi!</p>
+  <div class="contact-quick-links">
+    <a href="https://wa.me/6283844786894?text=Halo%20Muttaqi,%20saya%20tertarik%20dengan%20portofolio%20Anda!" target="_blank" class="contact-quick-card whatsapp">
+      <div class="contact-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></div>
+      <div class="contact-info"><div class="contact-label" data-i18n="contact.whatsapp.label">WhatsApp</div><div class="contact-value">+62 838-4478-6894</div></div>
+      <div class="contact-arrow">→</div>
+    </a>
+    <a href="https://www.instagram.com/apipuuuu?igsh=MXVoZHE0enh3c3dwYg==" target="_blank" class="contact-quick-card instagram">
+      <div class="contact-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></div>
+      <div class="contact-info"><div class="contact-label">Instagram</div><div class="contact-value">@apipuuuu</div></div>
+      <div class="contact-arrow">→</div>
+    </a>
+    <a href="mailto:muttaqi.zakwan@email.com?subject=Hello%20from%20Portfolio" class="contact-quick-card email">
+      <div class="contact-icon"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+      <div class="contact-info"><div class="contact-label">Email</div><div class="contact-value">muttaqi.zakwan@email.com</div></div>
+      <div class="contact-arrow">→</div>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="social-links">
+    <a href="https://github.com/Apipuuu" target="_blank" title="GitHub">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+    </a>
+    <a href="https://www.linkedin.com/in/muttaqi-zakwan-144a543b4" target="_blank" title="LinkedIn">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+    </a>
+    <a href="https://www.instagram.com/apipuuuu?igsh=MXVoZHE0enh3c3dwYg==" target="_blank" title="Instagram">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+    </a>
+    <a href="mailto:muttaqi.zakwan@email.com" title="Email">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M0 3v18h24v-18h-24zm21.518 2l-9.518 7.713-9.518-7.713h19.036zm-19.518 14v-11.817l10 8.104 10-8.104v11.817h-20z"/></svg>
+    </a>
+  </div>
+  <p data-i18n="footer.text">&copy; 2026 Muttaqi Zakwan Afif | Dibuat dengan ❤️ dan ☕</p>
+</footer>
+
+<button class="back-to-top" id="backToTop" onclick="scrollToTop()">↑</button>
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
